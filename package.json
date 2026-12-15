@@ -1,0 +1,10 @@
+{
+  "name": "ravy-marketplace",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build-vercel.mjs",
+    "test": "npm run build && node scripts/test-vercel.mjs && node --experimental-vm-modules scripts/test-ravy-firebase-portal.mjs"
+  }
+}
